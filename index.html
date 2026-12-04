@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desert Shores Lake House</title>
+<meta name="description" content="A private lakefront house in Las Vegas with its own pool and spa, 15 minutes from the Strip.">
+<meta name="theme-color" content="#0b3b4f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Plan: sun-washed lake resort. Big soft italic serif over water; one coral call to action; a tide line that follows the scroll. */
+:root{--sky:#f3fafb;--foam:#dff1f4;--water:#2a9db5;--lake:#0b3b4f;--deep:#072733;--sand:#f4e7cf;--sun:#ff7a59;--ink:#0d2c38;--mute:#476874;--line:#bcdbe2;
+--disp:'Fraunces',Georgia,'Times New Roman',serif;--body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;--pad:clamp(20px,6vw,96px);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 17px/1.65 var(--body);overflow-x:hidden}
+img{max-width:100%;display:block}a{color:#0b6a82}a:hover{color:var(--lake)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--disp);font-weight:400;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(38px,5.4vw,76px);line-height:1}h2 em{font-style:italic;font-variation-settings:'SOFT' 100;color:var(--water)}
+p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:#0b6a82}
+.lede{font-size:19px;color:var(--mute);max-width:54ch}.sec{position:relative;padding:clamp(64px,9vw,128px) var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:999px;font:700 16px var(--body);text-decoration:none;border:0;cursor:pointer;background:var(--sun);color:var(--deep);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,122,89,.35);color:var(--deep)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.8)}.btn.ghost:hover{background:rgba(255,255,255,.14);box-shadow:none;color:#fff}
+.shot{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#8ccfdd,#2a9db5 55%,#0b3b4f);display:flex;align-items:flex-end}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.shot:hover img{transform:scale(1.04)}
+.shot figcaption,.shot .cap{position:relative;z-index:1;margin:12px;padding:6px 12px;border-radius:999px;background:rgba(7,39,51,.72);color:#fff;font:600 12px var(--body)}
+.wave{display:block;width:100%;height:clamp(36px,6vw,80px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<svg id="tide" aria-hidden="true" preserveAspectRatio="none" style="position:absolute;top:0;left:0;width:100%;z-index:0;pointer-events:none"><path id="tide1" fill="none" stroke="#cfeaf0" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path id="tide2" fill="none" stroke="#e2f3f6" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding:12px var(--pad);background:rgba(243,250,251,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font:500 italic 24px var(--disp);color:var(--lake);text-decoration:none;font-variation-settings:'SOFT' 100}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 26px}.nav nav a{font:600 15px var(--body);color:var(--ink);text-decoration:none;padding:12px 0}.nav nav a:hover{color:var(--water)}
+.nav .btn{min-height:44px;padding:10px 22px;font-size:15px}
+@media(max-width:980px){.nav nav{gap:4px 16px}.nav nav a{font-size:14px}}@media(max-width:760px){.nav nav{display:none}}
+</style>
+<header class="nav">
+<a class="logo" href="#top">Desert Shores</a>
+<nav aria-label="Sections"><a href="#day">A day here</a><a href="#house">The house</a><a href="#lake">Lake life</a><a href="#gallery">Gallery</a><a href="#explore">Explore</a></nav>
+<a class="btn" href="#plan">Check dates</a>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(820px,92vh);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(170deg,#7cc7d8,#2a9db5 45%,#0b3b4f);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.1) translateY(-1.5%)}}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,39,51,.15),rgba(7,39,51,.2) 40%,rgba(7,39,51,.82))}
+.hero-in{position:relative;z-index:2;width:100%;padding:120px var(--pad) clamp(90px,11vw,150px);display:flex;flex-direction:column;gap:26px}
+.hero h1{font-size:clamp(54px,11vw,168px);line-height:.92;max-width:10ch}.hero .eyebrow{line-height:1.5}.hero h1 em{font-style:italic;font-variation-settings:'SOFT' 100;font-weight:300}
+.hero p.sub{font-size:clamp(18px,1.6vw,22px);max-width:44ch;color:#eaf6f8}
+.hero .eyebrow{color:#fff}.hero-waves{position:absolute;left:0;right:0;bottom:-1px;z-index:3}
+.hero-waves svg{position:absolute;bottom:0;left:0;width:200%;height:clamp(50px,8vw,110px);animation:swell 14s linear infinite}
+.hero-waves svg+svg{animation-duration:22s;opacity:.55}@keyframes swell{to{transform:translateX(-50%)}}
+</style>
+<section class="hero" id="top">
+<img src="assets/house-29.webp" alt="The lakeside balcony at Desert Shores, looking out over the water" onerror="this.remove()">
+<div class="hero-in">
+<p class="eyebrow">Private lakefront house · Las Vegas, Nevada</p>
+<h1>A different kind of <em>Vegas.</em></h1>
+<p class="sub">Five bedrooms on the water with a private pool and spa. Wake up to the lake, walk to dinner, and reach the Strip in 15 minutes when you want it.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn" href="#plan">Check dates</a><a class="btn ghost" href="#gallery">See the photos</a></div>
+</div>
+<div class="hero-waves" aria-hidden="true">
+<svg viewBox="0 0 2880 100" preserveAspectRatio="none"><path fill="#f3fafb" d="M0 60 C240 10 480 10 720 55 S1200 100 1440 60 C1680 10 1920 10 2160 55 S2640 100 2880 60 V100 H0Z"/></svg>
+<svg viewBox="0 0 2880 100" preserveAspectRatio="none"><path fill="#bfe5ec" d="M0 45 C240 85 480 85 720 45 S1200 5 1440 45 C1680 85 1920 85 2160 45 S2640 5 2880 45 V100 H0Z"/></svg>
+</div>
+</section>
+
+<main id="main" style="position:relative;z-index:1">
+<style>
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px 32px;padding:36px var(--pad) 0}
+.facts div{display:flex;flex-direction:column;gap:2px}.facts b{font:400 clamp(26px,2.6vw,38px)/1.1 var(--disp);color:var(--lake)}.facts span{font:600 14px var(--body);color:var(--mute)}
+</style>
+<section class="facts" aria-label="At a glance">
+<div><b>5</b><span>Bedrooms</span></div><div><b>3</b><span>Bathrooms</span></div><div><b>Private</b><span>Pool and spa</span></div><div><b>Lakefront</b><span>Terraces on the water</span></div><div><b>5 min</b><span>Walk to dinner</span></div><div><b>15 min</b><span>Drive to the Strip</span></div>
+</section>
+
+<style>
+.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px clamp(32px,6vw,96px);align-items:start}
+.day-head{display:flex;flex-direction:column;gap:22px;position:sticky;top:110px}
+.times{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.times li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}.times li:last-child{border-bottom:1px solid var(--line)}
+.times time{font:italic 300 26px/1.1 var(--disp);color:var(--water);font-variation-settings:'SOFT' 100}.times h3{font-size:26px;margin-bottom:6px}.times p{color:var(--mute)}
+@media(max-width:900px){.day{grid-template-columns:1fr}.day-head{position:static}}@media(max-width:520px){.times li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="sec day" id="day">
+<div class="day-head">
+
+<h2>Slow mornings. <em>Long sunsets.</em></h2>
+<p class="lede">Most Vegas trips run on casino time. This one runs on lake time, and the Strip is still there when you want it.</p>
+</div>
+<ol class="times">
+<li><time>Sunrise</time><div><h3>Coffee on the terrace</h3><p>The lake is at its calmest first thing. Take a cup out to the lake-view terrace and watch the water wake up.</p></div></li>
+<li><time>Midday</time><div><h3>Sand and boats</h3><p>The community beach lagoon and boats are a short walk away. Both are seasonal, so ask your host what is open for your dates.</p></div></li>
+<li><time>Afternoon</time><div><h3>Your own pool</h3><p>Back at the house, the private pool and spa sit under the palms. Nobody to share a lounger with.</p></div></li>
+<li><time>Evening</time><div><h3>Walk to dinner</h3><p>Lakeside Village is five minutes on foot. French bistro, lakefront patio or sourdough pizza, all on the water.</p></div></li>
+<li><time>Night</time><div><h3>Movie, steam, sleep</h3><p>End the day in the cinema den or the steam shower. Or call a car and be on the Strip in 15 minutes.</p></div></li>
+</ol>
+</section>
+
+<style>
+.house{background:var(--foam)}.house-top{display:flex;flex-wrap:wrap;gap:24px 64px;align-items:flex-end;justify-content:space-between;margin-bottom:40px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);padding-bottom:16px;margin:0 calc(var(--pad)*-1);padding-inline:var(--pad);scrollbar-width:thin}
+.room{flex:0 0 min(78vw,440px);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:14px}.room .shot{aspect-ratio:4/5}
+.room h3{font-size:28px}.room p{color:var(--mute);font-size:16px}
+.arrows{display:flex;gap:10px}.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--lake);background:transparent;color:var(--lake);cursor:pointer;display:grid;place-items:center}.arrows button:hover{background:var(--lake);color:#fff}
+</style>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#dff1f4" d="M0 80V40C180 0 360 0 540 36S900 80 1080 40S1320 0 1440 30V80Z"/></svg>
+<section class="sec house" id="house" style="padding-top:clamp(40px,5vw,72px)">
+<div class="house-top">
+<div style="display:flex;flex-direction:column;gap:22px"><h2>Room after room <em>facing the water.</em></h2></div>
+<div class="arrows"><button type="button" id="prev" aria-label="Previous room"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="Next room"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<div class="rail" id="rail" tabindex="0" aria-label="Rooms in the house">
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-19.webp" alt="Vaulted entry with chandelier and marble staircase" onerror="this.remove()"><figcaption>The entry</figcaption></figure><h3>A grand arrival</h3><p>A vaulted entry, a cascading chandelier and a marble staircase.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-25.webp" alt="Living room with stone fireplace and curved lounge chairs" onerror="this.remove()"><figcaption>The lounge</figcaption></figure><h3>Fireside lounge</h3><p>A stone fireplace and curved lounge chairs for the whole group.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-28.webp" alt="Dining room with sculptural stone wall" onerror="this.remove()"><figcaption>Dining</figcaption></figure><h3>The long table</h3><p>Dinner at home, set against a sculptural stone wall.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-07.webp" alt="Dark marble media room with wall-mounted screen" onerror="this.remove()"><figcaption>Cinema den</figcaption></figure><h3>Cinema den</h3><p>Dark marble, a big screen and a door that shuts.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-14.webp" alt="Lakefront deck at sunset" onerror="this.remove()"><figcaption>The terraces</figcaption></figure><h3>Lake-view terraces</h3><p>Sunrise coffee, sunset drinks, and a lake-view office when work calls.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-18.webp" alt="Dark kitchen cabinetry with stacked stainless ovens" onerror="this.remove()"><figcaption>Kitchen</figcaption></figure><h3>A kitchen for staying in</h3><p>Stacked ovens and a broad cooking area for the nights you eat at home.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-17.webp" alt="Wet bar beside the staircase with blue accent lighting" onerror="this.remove()"><figcaption>The bar</figcaption></figure><h3>A bar of your own</h3><p>A wet bar by the stairs, lit in blue.</p></article>
+<article class="room"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-02.webp" alt="Home office with a leather sofa and a lake view" onerror="this.remove()"><figcaption>Office</figcaption></figure><h3>The lake-view office</h3><p>A desk, a sofa and the water outside the window.</p></article>
+</div>
+</section>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#dff1f4" d="M0 0V36C180 76 360 76 540 40S900 0 1080 38S1320 78 1440 46V0Z"/></svg>
+
+<style>
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px clamp(32px,6vw,88px);align-items:center}
+.split .txt{display:flex;flex-direction:column;gap:22px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.duo .shot{aspect-ratio:3/4}.duo .shot:last-child{margin-top:48px}
+.card{border:1px solid var(--line);background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px}.card h3{font-size:24px}.card p{color:var(--mute);font-size:16px}
+</style>
+<section class="sec split" id="pool">
+<div class="txt"><h2>Palms, a pool and <em>the spa at sunset.</em></h2><p class="lede">The private pool and spa sit on the lake side of the house. Swim through the heat of the day, then stay in the water while the sky turns gold.</p></div>
+<div class="duo"><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-34.webp" alt="Pool and spa at sunset" onerror="this.remove()"><figcaption>Sunset</figcaption></figure><figure class="shot" style="margin:0"><img loading="lazy" src="assets/house-31.webp" alt="Pool and spa at twilight" onerror="this.remove()"><figcaption>Twilight</figcaption></figure></div>
+</section>
+
+<style>
+.lake{background:var(--lake);color:#fff}.lake h2 em{color:#8fd8e6}.lake .eyebrow{color:#8fd8e6}.lake .lede{color:#cfe6ec}
+.lake-top{display:flex;flex-direction:column;gap:22px;margin-bottom:44px}.lake .wide{aspect-ratio:21/9}@media(max-width:700px){.lake .wide{aspect-ratio:4/3}}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 24px;margin-top:44px}@media(min-width:760px){.trio,.near,.beds{grid-template-columns:repeat(3,minmax(0,1fr))!important}}.trio h3{font-size:28px;margin-bottom:8px}.trio p{color:#cfe6ec}
+.lake .note{margin-top:36px;font-size:15px;color:#cfe6ec}.lake a{color:#8fd8e6}.lake a:hover{color:#fff}
+</style>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b3b4f" d="M0 80V44C200 4 380 8 560 40S920 80 1100 42S1330 4 1440 34V80Z"/></svg>
+<section class="sec lake" id="lake" style="padding-top:clamp(40px,5vw,72px)">
+<div class="lake-top"><h2>The Desert Shores <em>way of life.</em></h2><p class="lede">Four lakes, a sandy lagoon and a waterfront village, tucked into a quiet neighborhood most visitors never find.</p></div>
+<figure class="shot wide" style="margin:0"><img loading="lazy" src="assets/life-01.webp" alt="Aerial view of the Desert Shores lakes" onerror="this.remove()"><figcaption>Desert Shores from above</figcaption></figure>
+<div class="trio">
+<div><figure class="shot" style="margin:0 0 18px;aspect-ratio:4/3"><img loading="lazy" src="assets/life-05.webp" alt="Sand beach beside the turquoise community lagoon, with umbrellas and palms" onerror="this.remove()"></figure><h3>The beach lagoon</h3><p>Real sand and a swimming lagoon, a short walk from the house.</p></div>
+<div><figure class="shot" style="margin:0 0 18px;aspect-ratio:4/3"><img loading="lazy" src="assets/life-04.webp" alt="Community boat dock with small boats and colorful kayaks" onerror="this.remove()"></figure><h3>Out on the water</h3><p>Community boats and kayaks for a slow lap around the lake.</p></div>
+<div><figure class="shot" style="margin:0 0 18px;aspect-ratio:4/3"><img loading="lazy" src="assets/life-03.webp" alt="Restaurant terrace at sunset, reflected in the lake" onerror="this.remove()"></figure><h3>Dinner on the shore</h3><p>Restaurant patios right at the water&#39;s edge in Lakeside Village.</p></div>
+</div>
+<p class="note">Beach and boat access are seasonal, follow association rules and need guest credentials. Confirm with your host before you travel. <a href="https://www.mydesertshores.com/lagoon-beach-park">Beach and access details</a></p>
+</section>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b3b4f" d="M0 0V40C200 80 380 74 560 42S920 0 1100 40S1330 78 1440 48V0Z"/></svg>
+
+<style>
+.eat-list{display:flex;flex-direction:column}.eat-list a{display:flex;gap:20px;align-items:baseline;justify-content:space-between;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.eat-list a:last-of-type{border-bottom:1px solid var(--line)}.eat-list b{font:400 clamp(24px,2.6vw,34px)/1.1 var(--disp);display:block;transition:transform .25s}.eat-list a:hover b{transform:translateX(8px);color:var(--water)}
+.eat-list small{font-size:15px;color:var(--mute)}.eat-list i{font:700 13px var(--body);font-style:normal;color:#0b6a82;white-space:nowrap}
+</style>
+<section class="sec split" id="explore" style="align-items:start">
+<div class="txt"><h2>Five places to eat, <em>five minutes on foot.</em></h2><p class="lede">No car and no valet line. Follow the path to Lakeside Village and pick a patio.</p>
+<figure class="shot" style="margin:8px 0 0;aspect-ratio:4/3"><img loading="lazy" src="assets/house-13.webp" alt="Terrace seating under string lights at sunset" onerror="this.remove()"><figcaption>Back home after dinner</figcaption></figure></div>
+<div class="eat-list">
+<a href="https://marchebacchus.com/"><span><b>Marché Bacchus</b><small>French bistro and wine shop</small></span><i>Visit site</i></a>
+<a href="https://americanalasvegas.com/"><span><b>Americana</b><small>Modern American with a lakefront patio</small></span><i>Visit site</i></a>
+<a href="https://buenavistakitchen.com/"><span><b>Buena Vista Kitchen</b><small>Mexican breakfast and lunch</small></span><i>Visit site</i></a>
+<a href="https://www.thedailybreadlv.com/"><span><b>The Daily Bread</b><small>Artisan bakery and café</small></span><i>Visit site</i></a>
+<a href="https://www.superchilllasvegas.com/restaurant"><span><b>Super Chill Lakeside</b><small>Sourdough pizza and desserts</small></span><i>Visit site</i></a>
+<p style="padding-top:20px;font-size:15px"><a href="https://www.lakesideeventcenter.com/restaurant-row/">Full neighborhood guide</a></p>
+</div>
+</section>
+
+<section class="sec split" style="padding-top:0">
+<figure class="shot" style="margin:0;aspect-ratio:4/5;max-height:640px"><img loading="lazy" src="assets/house-01.webp" alt="Steam shower with a view of the lake" onerror="this.remove()"><figcaption>Steam shower</figcaption></figure>
+<div class="txt"><h2>Steam, stone and <em>a view of the lake.</em></h2><p class="lede">The steam shower looks straight out over the water. For a full spa day, there is one in the neighborhood.</p>
+<div class="card"><h3>The Spa at Lakeside 2.0</h3><p>Massages, facials and body treatments, by appointment. Independently operated.</p><a href="https://spaatlakeside.com/" style="font-weight:700;padding:8px 0">spaatlakeside.com</a></div></div>
+</section>
+
+<section class="sec" style="padding-top:0;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;gap:22px 64px;align-items:flex-end;justify-content:space-between"><div style="display:flex;flex-direction:column;gap:22px"><h2>Five bedrooms, <em>three baths.</em></h2></div><p class="lede">The primary bedroom has its own sitting area. A downstairs sofa bedroom suits anyone who would rather skip the stairs.</p></div>
+<div class="beds" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px">
+<figure class="shot" style="margin:0;aspect-ratio:16/10"><img loading="lazy" src="assets/house-11.webp" alt="Primary bedroom with sitting area" onerror="this.remove()"><figcaption>Primary bedroom</figcaption></figure>
+<figure class="shot" style="margin:0;aspect-ratio:16/10"><img loading="lazy" src="assets/house-35.webp" alt="King guest suite with a tufted headboard" onerror="this.remove()"><figcaption>King guest suite</figcaption></figure>
+<figure class="shot" style="margin:0;aspect-ratio:16/10"><img loading="lazy" src="assets/house-32.webp" alt="Downstairs sofa bedroom" onerror="this.remove()"><figcaption>Downstairs sofa bedroom</figcaption></figure>
+</div>
+</section>
+
+<style>
+.gal{background:var(--sand)}.chips{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0}
+.chips button{min-height:44px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--lake);background:transparent;color:var(--lake);font:700 14px var(--body);cursor:pointer}.chips button[aria-pressed="true"]{background:var(--lake);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:10px}.grid .shot .cap{font-size:11px;margin:8px;padding:5px 9px}}.grid.short .shot:nth-child(n+13){display:none}.grid .shot{aspect-ratio:4/3;margin:0}.grid .shot[hidden]{display:none}.grid .shot{cursor:zoom-in;border:0;padding:0;font:inherit;text-align:left}
+#lb{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh}#lb::backdrop{background:rgba(7,39,51,.9)}#lb img{max-width:100%;max-height:82vh;border-radius:16px;margin:0 auto}#lb p{color:#fff;text-align:center;padding:12px;font-weight:600}#lb button{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--deep);font:700 20px var(--body);cursor:pointer}
+</style>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4e7cf" d="M0 80V40C180 0 360 0 540 36S900 80 1080 40S1320 0 1440 30V80Z"/></svg>
+<section class="sec gal" id="gallery" style="padding-top:clamp(40px,5vw,72px)">
+<div style="display:flex;flex-direction:column;gap:22px"><h2>Look a little <em>closer.</em></h2><p class="lede" style="color:#5a4a2c">41 photographs of the house and the life around it.</p></div>
+<div class="chips" role="group" aria-label="Filter photos"><button type="button" aria-pressed="true" data-f="all">All 41</button><button type="button" aria-pressed="false" data-f="w">Waterfront</button><button type="button" aria-pressed="false" data-f="l">Living</button><button type="button" aria-pressed="false" data-f="b">Bedrooms</button><button type="button" aria-pressed="false" data-f="s">Spa</button><button type="button" aria-pressed="false" data-f="x">Lifestyle</button></div>
+<div class="grid short" id="grid"></div>
+<p style="margin-top:28px"><button type="button" class="outline" id="more" style="background:transparent;cursor:pointer;font:700 16px var(--body)">Show all 41 photos</button></p>
+<dialog id="lb" aria-label="Photo"><button type="button" id="lbx" aria-label="Close photo">✕</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<p style="margin-top:28px;font-size:15px;color:#5a4a2c">Some photos are virtually staged or enhanced. Furnishings and amenities are confirmed with your host.</p>
+</section>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4e7cf" d="M0 0V36C180 76 360 76 540 40S900 0 1080 38S1320 78 1440 46V0Z"/></svg>
+
+<style>
+.near{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin:40px 0 28px}
+.near div{border-top:3px solid var(--water);padding-top:20px;display:flex;flex-direction:column;gap:6px}.near b{font:300 italic clamp(48px,6vw,84px)/1 var(--disp);color:var(--lake);font-variation-settings:'SOFT' 100}.near h3{font-size:26px}.near p{color:var(--mute);font-size:16px}
+.outline{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:999px;border:1.5px solid var(--lake);color:var(--lake);font-weight:700;text-decoration:none}.outline:hover{background:var(--lake);color:#fff}
+</style>
+<section class="sec">
+<div style="display:flex;flex-direction:column;gap:22px"><h2>Close to <em>everything.</em></h2></div>
+<div class="near">
+<div><b>5 min</b><h3>Lakeside Village</h3><p>On foot. Dining, the beach, boats and a day spa.</p></div>
+<div><b>10 min</b><h3>Downtown Summerlin</h3><p>By car. Shopping and dining.</p></div>
+<div><b>15 min</b><h3>The Las Vegas Strip</h3><p>By car. Restaurants, shows and nightlife.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between"><span style="font-size:15px;color:var(--mute)">Travel times are host estimates.</span><a class="outline" href="https://www.google.com/maps/search/?api=1&query=7920+Marbella+Circle+Las+Vegas+NV+89128">Open the map</a></div>
+</section>
+
+<style>
+.plan{margin:0 clamp(12px,2vw,32px);border-radius:36px;background:var(--lake);color:#fff;padding:clamp(28px,6vw,88px);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:44px clamp(32px,6vw,88px);position:relative;overflow:hidden}
+.plan h2 em{color:#8fd8e6}.plan .eyebrow{color:#8fd8e6}.plan .lede{color:#cfe6ec}.plan .txt a{color:#fff}
+.plan form{background:#fff;color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;align-content:start}
+.plan label{display:flex;flex-direction:column;gap:6px;font:600 14px var(--body);color:var(--mute)}
+.plan input,.plan textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1.5px solid #7fa9b6;background:var(--sky);color:var(--ink);font:400 16px var(--body)}
+.plan .full{grid-column:1/-1}#sent{font-size:15px;color:var(--mute)}
+</style>
+<section class="plan" id="plan">
+<div class="txt" style="display:flex;flex-direction:column;gap:22px">
+<h2>Tell Micah <em>your dates.</em></h2>
+<p class="lede">Rates and availability are confirmed directly with your host. This is an inquiry, not a live booking calendar.</p>
+<div style="display:flex;flex-direction:column;gap:2px;margin-top:8px"><a href="tel:+17028109080" style="font:400 clamp(30px,3.4vw,44px) var(--disp);text-decoration:none;padding:6px 0">702-810-9080</a><a href="mailto:hotboxunlimited@gmail.com" style="padding:10px 0;font-weight:600">hotboxunlimited@gmail.com</a></div>
+</div>
+<form id="inq" novalidate>
+<label for="f-in">Arrival<input id="f-in" type="date" name="arrival"></label>
+<label for="f-out">Departure<input id="f-out" type="date" name="departure"></label>
+<label for="f-g">Guests<input id="f-g" type="number" min="1" name="guests" inputmode="numeric"></label>
+<label for="f-n">Your name<input id="f-n" type="text" name="name" autocomplete="name"></label>
+<label for="f-e" class="full">Your email<input id="f-e" type="email" name="email" autocomplete="email"></label>
+<label for="f-m" class="full">Anything we should know?<textarea id="f-m" name="message" rows="4"></textarea></label>
+<button class="btn full" type="submit">Send inquiry</button>
+<p id="sent" class="full" role="status">Opens your email app with the details filled in. Or write to hotboxunlimited@gmail.com.</p>
+</form>
+</section>
+</main>
+
+<style>
+footer{position:relative;z-index:1;padding:64px var(--pad) 48px;display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 28px}footer nav a{padding:12px 0;font-weight:600}footer small{flex-basis:100%;color:var(--mute);font-size:14px;max-width:80ch}
+</style>
+<footer>
+<div><a class="logo" href="#top" style="font-size:30px">Desert Shores</a><p style="color:var(--mute);font-size:15px">Lakefront residence · Las Vegas, Nevada</p></div>
+<nav aria-label="Footer"><a href="mailto:hotboxunlimited@gmail.com">Email the host</a><a href="https://www.mydesertshores.com/lagoon-beach-park">Guest information</a><a href="https://www.lakesideeventcenter.com/restaurant-row/">Neighborhood guide</a><a href="#top">Back to the view</a></nav>
+<small>Rates and availability are confirmed with the host. Beach and boat access are seasonal and subject to association rules. Some photos are virtually staged or enhanced.</small>
+</footer>
+
+<script>
+(function(){
+var B='assets/';
+var photos=[["house-29", "Life at the water’s edge", "w"], ["house-31", "Poolside at twilight", "w"], ["house-19", "An entrance with presence", "l"], ["house-34", "A sunset swim at home", "w"], ["house-33", "Coffee with a lake view", "l"], ["house-14", "Your sunset seat", "w"], ["house-25", "A double-height evening lounge", "l"], ["house-28", "Dinner, beautifully set", "l"], ["house-01", "A private steam retreat", "s"], ["house-11", "The primary suite", "b"], ["house-35", "The king guest suite", "b"], ["house-32", "The downstairs sofa bedroom", "b"], ["life-05", "A beach in the desert", "x"], ["life-04", "Days out on the water", "x"], ["life-01", "On the lake", "x"], ["life-03", "Dinner with a view", "x"], ["house-23", "The lake house at dusk", "w"], ["house-13", "Evenings under the terrace", "w"], ["house-07", "Settle in for movie night", "l"], ["house-18", "A kitchen made for staying in", "l"], ["house-17", "A bar of your own", "l"], ["house-20", "Quiet corners, considered details", "l"], ["house-08", "Game day at home", "l"], ["house-02", "The lake-view office", "l"], ["house-03", "Spa with a lake view", "s"], ["house-04", "A warm welcome to the spa", "s"], ["house-05", "The double vanity", "s"], ["house-36", "King suite workspace", "b"], ["house-37", "King suite comforts", "b"], ["house-10", "A beautifully lit dressing room", "b"], ["house-12", "Room to unpack", "b"], ["house-15", "A softer place to land", "b"], ["house-16", "A cozy guest-room corner", "b"], ["house-26", "A slow night in", "b"], ["house-22", "A little color along the way", "l"], ["house-27", "Indoor-outdoor living", "w"], ["house-06", "Golden hour on the deck", "w"], ["house-09", "Wake up beside the lake", "b"], ["house-30", "A desk with a view", "l"], ["life-02", "The neighborhood from above", "x"], ["house-24", "The terrace after sunset", "w"]];
+var grid=document.getElementById('grid');
+photos.forEach(function(p){var f=document.createElement('button');f.type='button';f.className='shot';f.setAttribute('aria-label','View photo: '+p[1]);f.onclick=function(){var d=document.getElementById('lb');document.getElementById('lbi').src=B+p[0]+'.webp';document.getElementById('lbi').alt=p[1];document.getElementById('lbc').textContent=p[1];if(d.showModal)d.showModal()};f.dataset.c=p[2];var i=new Image();i.loading='lazy';i.alt=p[1];i.onerror=function(){i.remove()};i.src=B+p[0]+'.webp';var c=document.createElement('span');c.className='cap';c.textContent=p[1];f.append(i,c);grid.append(f)});
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});grid.classList.remove('short');more.parentNode.hidden=true;grid.querySelectorAll('.shot').forEach(function(f){f.hidden=b.dataset.f!=='all'&&f.dataset.c!==b.dataset.f})})});
+
+var more=document.getElementById('more');more.onclick=function(){grid.classList.remove('short');more.parentNode.hidden=true};
+document.getElementById('lbx').onclick=function(){document.getElementById('lb').close()};document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)this.close()});
+var rail=document.getElementById('rail');function go(d){rail.scrollBy({left:d*Math.min(460,rail.clientWidth*.8),behavior:'smooth'})}
+document.getElementById('prev').onclick=function(){go(-1)};document.getElementById('next').onclick=function(){go(1)};
+rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+
+document.getElementById('inq').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value};
+var body='Name: '+v('f-n')+'\nEmail: '+v('f-e')+'\nArrival: '+v('f-in')+'\nDeparture: '+v('f-out')+'\nGuests: '+v('f-g')+'\n\n'+v('f-m');
+document.getElementById('sent').textContent='Your email app should open with the details filled in. If it does not, write to hotboxunlimited@gmail.com or call 702-810-9080.';
+window.location.href='mailto:hotboxunlimited@gmail.com?subject='+encodeURIComponent('Desert Shores stay inquiry')+'&body='+encodeURIComponent(body)});
+
+/* Tide line: a ripple down the page that draws as you scroll */
+var svg=document.getElementById('tide'),p1=document.getElementById('tide1'),p2=document.getElementById('tide2');
+function build(){var H=document.documentElement.scrollHeight;svg.style.height=H+'px';svg.setAttribute('viewBox','0 0 100 '+H);
+var step=Math.max(520,window.innerHeight*.75),d='M 72 0',px=72,i=0;for(var y=0;y<H;y+=step,i++){var nx=i%2?88:12;d+=' C '+px+' '+(y+step*.55)+' '+nx+' '+(y+step*.45)+' '+nx+' '+(y+step);px=nx}
+p1.setAttribute('d',d);p2.setAttribute('d',d);p2.setAttribute('transform','translate(1.8 14)');draw()}
+function draw(){var H=document.documentElement.scrollHeight,vh=window.innerHeight;if(H<=vh*1.2){svg.style.clipPath='none';return}
+var y=Math.min(H,(window.scrollY||document.documentElement.scrollTop)+vh*.8);svg.style.clipPath='inset(0 0 '+(H-y)+'px 0)'}
+var t=0;window.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(function(){t=0;draw()})},{passive:true});
+window.addEventListener('resize',build);window.addEventListener('load',build);build();
+})();
+</script>
+</body>
+</html>

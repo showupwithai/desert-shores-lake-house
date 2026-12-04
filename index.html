@@ -12,7 +12,7 @@
 /* Plan: sun-washed lake resort. Big soft italic serif over water; one coral call to action; a tide line that follows the scroll. */
 :root{--sky:#f3fafb;--foam:#dff1f4;--water:#2a9db5;--lake:#0b3b4f;--deep:#072733;--sand:#f4e7cf;--sun:#ff7a59;--ink:#0d2c38;--mute:#476874;--line:#bcdbe2;
 --disp:'Fraunces',Georgia,'Times New Roman',serif;--body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;--pad:clamp(20px,6vw,96px);color-scheme:light}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:var(--sky);color:var(--ink);font:400 17px/1.65 var(--body);overflow-x:hidden}
 img{max-width:100%;display:block}a{color:#0b6a82}a:hover{color:var(--lake)}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
@@ -27,6 +27,9 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.shot:hover img{transform:scale(1.04)}
 .shot figcaption,.shot .cap{position:relative;z-index:1;margin:12px;padding:6px 12px;border-radius:999px;background:rgba(7,39,51,.72);color:#fff;font:600 12px var(--body)}
 .wave{display:block;width:100%;height:clamp(36px,6vw,80px)}
+.anc{position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none}
+.linkbtn{background:none;border:0;padding:12px 0;font:600 16px var(--body);color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+@media(max-width:760px){#tide{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -39,12 +42,21 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .logo{font:500 italic 24px var(--disp);color:var(--lake);text-decoration:none;font-variation-settings:'SOFT' 100}
 .nav nav{display:flex;flex-wrap:wrap;gap:4px 26px}.nav nav a{font:600 15px var(--body);color:var(--ink);text-decoration:none;padding:12px 0}.nav nav a:hover{color:var(--water)}
 .nav .btn{min-height:44px;padding:10px 22px;font-size:15px}
-@media(max-width:980px){.nav nav{gap:4px 16px}.nav nav a{font-size:14px}}@media(min-width:761px) and (max-width:980px){header.nav{padding-inline:28px;gap:8px 16px}}@media(max-width:760px){.nav nav{display:none}}
+.brand{display:flex;align-items:center;gap:11px;line-height:1}.brand svg{width:42px;height:35px;flex:none;color:var(--water)}
+.brand span{display:flex;flex-direction:column;gap:5px}.brand small{font:700 9px/1 var(--body);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.cta{display:flex;align-items:center;gap:8px 18px}.tel{font:700 15px var(--body);color:var(--lake);text-decoration:none;white-space:nowrap;padding:12px 0}
+.burger{display:none;width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--lake);background:transparent;color:var(--lake);cursor:pointer;place-items:center;padding:0}
+.nav nav .m-only{display:none}
+@media(max-width:350px){.brand svg{display:none}}
+@media(max-width:1240px){.tel{display:none}}
+@media(max-width:1060px){.nav nav{gap:4px 16px}.nav nav a{font-size:14px}}
+@media(min-width:761px) and (max-width:1060px){header.nav{padding-inline:24px;gap:8px 14px}.nav nav{gap:4px 13px}.brand svg{width:34px;height:28px}.brand{gap:8px}.logo.brand{font-size:21px}.brand small{font-size:8px;letter-spacing:.16em}.nav .btn{padding:10px 16px}}
+@media(max-width:760px){header.nav{padding-inline:18px}.burger{display:grid;width:42px;height:42px}.nav{gap:8px 8px}.cta{gap:6px}.nav nav{display:none;order:3;flex-basis:100%;flex-direction:column;gap:0;padding:4px 0 6px}.nav.open nav{display:flex}.nav nav a{font-size:17px;padding:14px 2px;border-top:1px solid var(--line)}.nav nav .m-only{display:block}.nav .btn{padding:10px 13px;font-size:14px;min-height:42px}.brand svg{width:32px;height:27px}.brand{gap:8px}.logo.brand{font-size:20px}.brand small{font-size:7.5px;letter-spacing:.16em}}
 </style>
 <header class="nav">
-<a class="logo" href="#top">Desert Shores</a>
-<nav aria-label="Sections"><a href="#day">A day here</a><a href="#house">The house</a><a href="#lake">Lake life</a><a href="#gallery">Gallery</a><a href="#explore">Explore</a></nav>
-<a class="btn" href="#plan">Check dates</a>
+<a class="logo brand" href="#top" aria-label="Desert Shores Lakefront Residence, back to top"><svg viewBox="0 0 48 40" fill="none" aria-hidden="true"><path d="M5 21c7-9 12 8 20 0s12 7 18 0M5 29c7-9 12 8 20 0s12 7 18 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M16 13a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Desert Shores<small>Lakefront Residence</small></span></a>
+<nav id="menu" aria-label="Sections"><a href="#day">A day here</a><a href="#house">The house</a><a href="#lake">Lake life</a><a href="#explore">Explore</a><a href="#spa">Spa</a><a href="#gallery">Gallery</a><a class="m-only" href="tel:+17028109080">Call 702-810-9080</a></nav>
+<div class="cta"><a class="tel" href="tel:+17028109080">702-810-9080</a><a class="btn" href="#plan">Check dates</a><button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
 </header>
 
 <style>
@@ -62,7 +74,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 @media(max-width:760px){.hero{min-height:0}.hero-in{padding-top:110px}.hero::after{background:linear-gradient(180deg,rgba(7,39,51,.1),rgba(7,39,51,.5) 15%,rgba(7,39,51,.72) 36%,rgba(7,39,51,.84))}.hero h1,.hero .eyebrow,.hero p.sub{text-shadow:0 2px 16px rgba(7,39,51,.6)}}
 @media(min-width:761px){.hero::after{background:linear-gradient(90deg,rgba(7,39,51,.5),rgba(7,39,51,0) 70%),linear-gradient(180deg,rgba(7,39,51,.08),rgba(7,39,51,.2) 22%,rgba(7,39,51,.6) 48%,rgba(7,39,51,.84))}.hero h1,.hero .eyebrow,.hero p.sub{text-shadow:0 2px 18px rgba(7,39,51,.6)}}
 </style>
-<section class="hero" id="top">
+<section class="hero" id="top"><span id="home" class="anc"></span>
 <img src="assets/house-29.webp" alt="The lakeside balcony at Desert Shores, looking out over the water" onerror="this.remove()">
 <div class="hero-in">
 <p class="eyebrow">Private lakefront house · Las Vegas, Nevada</p>
@@ -116,7 +128,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .arrows{display:flex;gap:10px}.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--lake);background:transparent;color:var(--lake);cursor:pointer;display:grid;place-items:center}.arrows button:hover{background:var(--lake);color:#fff}
 </style>
 <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#dff1f4" d="M0 80V40C180 0 360 0 540 36S900 80 1080 40S1320 0 1440 30V80Z"/></svg>
-<section class="sec house" id="house" style="padding-top:clamp(40px,5vw,72px)">
+<section class="sec house" id="house" style="padding-top:clamp(40px,5vw,72px)"><span id="residence" class="anc"></span>
 <div class="house-top">
 <div style="display:flex;flex-direction:column;gap:22px"><h2>Room after room <em>facing the water.</em></h2></div>
 <div class="arrows"><button type="button" id="prev" aria-label="Previous room"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="Next room"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -151,7 +163,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .lake .note{margin-top:36px;font-size:15px;color:#cfe6ec}.lake a{color:#8fd8e6}.lake a:hover{color:#fff}
 </style>
 <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b3b4f" d="M0 80V44C200 4 380 8 560 40S920 80 1100 42S1330 4 1440 34V80Z"/></svg>
-<section class="sec lake" id="lake" style="padding-top:clamp(40px,5vw,72px)">
+<section class="sec lake" id="lake" style="padding-top:clamp(40px,5vw,72px)"><span id="lifestyle" class="anc"></span>
 <div class="lake-top"><h2>The Desert Shores <em>way of life.</em></h2><p class="lede">Four lakes, a sandy lagoon and a waterfront village, tucked into a quiet neighborhood most visitors never find.</p></div>
 <figure class="shot wide" style="margin:0"><img loading="lazy" src="assets/life-01.webp" alt="Aerial view of the Desert Shores lakes" onerror="this.remove()"><figcaption>Desert Shores from above</figcaption></figure>
 <div class="trio">
@@ -168,7 +180,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .eat-list a:last-of-type{border-bottom:1px solid var(--line)}.eat-list b{font:400 clamp(24px,2.6vw,34px)/1.1 var(--disp);display:block;transition:transform .25s}.eat-list a:hover b{transform:translateX(8px);color:var(--water)}
 .eat-list small{font-size:15px;color:var(--mute)}.eat-list i{font:700 13px var(--body);font-style:normal;color:#0b6a82;white-space:nowrap}
 </style>
-<section class="sec split" id="explore" style="align-items:start">
+<section class="sec split" id="explore" style="align-items:start"><span id="dining" class="anc"></span>
 <div class="txt"><h2>Five places to eat, <em>five minutes on foot.</em></h2><p class="lede">No car and no valet line. Follow the path to Lakeside Village and pick a patio.</p>
 <figure class="shot" style="margin:8px 0 0;aspect-ratio:4/3"><img loading="lazy" src="assets/house-13.webp" alt="Terrace seating under string lights at sunset" onerror="this.remove()"><figcaption>Back home after dinner</figcaption></figure></div>
 <div class="eat-list">
@@ -181,10 +193,13 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 </div>
 </section>
 
-<section class="sec split" style="padding-top:0">
-<figure class="shot" style="margin:0;aspect-ratio:4/5;max-height:640px"><img loading="lazy" src="assets/house-01.webp" alt="Steam shower with a view of the lake" onerror="this.remove()"><figcaption>Steam shower</figcaption></figure>
-<div class="txt"><h2>Steam, stone and <em>a view of the lake.</em></h2><p class="lede">The steam shower looks straight out over the water. For a full spa day, there is one in the neighborhood.</p>
-<div class="card"><h3>The Spa at Lakeside 2.0</h3><p>Massages, facials and body treatments, by appointment. Independently operated.</p><a href="https://spaatlakeside.com/" style="font-weight:700;padding:8px 0">spaatlakeside.com</a></div></div>
+<style>.spa-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.spa-two .shot{aspect-ratio:4/3;margin:0}</style>
+<section class="sec split" id="spa" style="padding-top:0">
+<figure class="shot" style="margin:0;aspect-ratio:4/5;max-height:680px"><img loading="lazy" src="assets/house-01.webp" alt="Steam shower with a view of the lake" onerror="this.remove()"><figcaption>Your steam shower</figcaption></figure>
+<div class="txt"><p class="eyebrow">Your private spa retreat</p><h2>Steam, stone and <em>a view of the lake.</em></h2><p class="lede">Warm light, dark stone and a steam shower that looks straight out over the water. It is the small ritual that makes coming home the best part of the day.</p>
+<div class="spa-two"><figure class="shot"><img loading="lazy" src="assets/house-03.webp" alt="Dark stone steam shower with rain heads, rolled towels and a window onto the lake" onerror="this.remove()"><figcaption>Lake view</figcaption></figure><figure class="shot"><img loading="lazy" src="assets/house-04.webp" alt="Marble floor leading to the glass steam shower, with candles and a fireplace" onerror="this.remove()"><figcaption>The way in</figcaption></figure></div>
+<p><a class="outline" href="#gallery" id="spa-pics">See the spa photos</a></p>
+<div class="card"><p class="eyebrow" style="margin-bottom:6px;font-size:12px;color:#0b6a82">A little extra, nearby</p><h3>The Spa at Lakeside 2.0</h3><p>Massages, facials and body treatments, by appointment. Independently operated.</p><a href="https://spaatlakeside.com/" style="font-weight:700;padding:8px 0">spaatlakeside.com</a></div></div>
 </section>
 
 <section class="sec" style="padding-top:0;display:flex;flex-direction:column;gap:40px">
@@ -218,7 +233,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .near div{border-top:3px solid var(--water);padding-top:20px;display:flex;flex-direction:column;gap:6px}.near b{font:300 italic clamp(48px,6vw,84px)/1 var(--disp);color:var(--lake);font-variation-settings:'SOFT' 100}.near h3{font-size:26px}.near p{color:var(--mute);font-size:16px}
 .outline{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:999px;border:1.5px solid var(--lake);color:var(--lake);font-weight:700;text-decoration:none}.outline:hover{background:var(--lake);color:#fff}
 </style>
-<section class="sec">
+<section class="sec" id="location">
 <div style="display:flex;flex-direction:column;gap:22px"><h2>Close to <em>everything.</em></h2></div>
 <div class="near">
 <div><b>5 min</b><h3>Lakeside Village</h3><p>On foot. Dining, the beach, boats and a day spa.</p></div>
@@ -238,13 +253,15 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .plan label{min-width:0}.plan input,.plan textarea{min-width:0;max-width:100%}
 @supports (-webkit-touch-callout:none){.plan input[type=date]{-webkit-appearance:none;appearance:none;display:block}.plan input[type=date]::-webkit-date-and-time-value{text-align:left}}
 </style>
-<section class="plan" id="plan">
+<section class="plan" id="plan"><span id="stay" class="anc"></span>
 <div class="txt" style="display:flex;flex-direction:column;gap:22px">
 <h2>Tell Micah <em>your dates.</em></h2>
 <p class="lede">Rates and availability are confirmed directly with your host. This is an inquiry, not a live booking calendar.</p>
+<p><button type="button" class="linkbtn" data-info>Before your stay: a few useful details</button></p>
 <div style="display:flex;flex-direction:column;gap:2px;margin-top:8px"><a href="tel:+17028109080" style="font:400 clamp(30px,3.4vw,44px) var(--disp);text-decoration:none;padding:6px 0">702-810-9080</a><a href="mailto:hotboxunlimited@gmail.com" style="padding:10px 0;font-weight:600">hotboxunlimited@gmail.com</a></div>
 </div>
 <form id="inq" novalidate>
+<input id="f-h" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;min-height:0;height:1px">
 <label for="f-in">Arrival<input id="f-in" type="date" name="arrival"></label>
 <label for="f-out">Departure<input id="f-out" type="date" name="departure"></label>
 <label for="f-g">Guests<input id="f-g" type="number" min="1" name="guests" inputmode="numeric"></label>
@@ -252,7 +269,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 <label for="f-e" class="full">Your email<input id="f-e" type="email" name="email" autocomplete="email"></label>
 <label for="f-m" class="full">Anything we should know?<textarea id="f-m" name="message" rows="4"></textarea></label>
 <button class="btn full" type="submit">Send inquiry</button>
-<p id="sent" class="full" role="status">Opens your email app with the details filled in. Or write to hotboxunlimited@gmail.com.</p>
+<p id="sent" class="full" role="status">Your inquiry goes straight to Micah by email. Or write to hotboxunlimited@gmail.com.</p>
 </form>
 </section>
 </main>
@@ -262,10 +279,22 @@ footer{position:relative;z-index:1;padding:64px var(--pad) 48px;display:flex;fle
 footer nav{display:flex;flex-wrap:wrap;gap:4px 28px}footer nav a{padding:12px 0;font-weight:600}footer small{flex-basis:100%;color:var(--mute);font-size:14px;max-width:80ch}
 </style>
 <footer>
-<div><a class="logo" href="#top" style="font-size:30px">Desert Shores</a><p style="color:var(--mute);font-size:15px">Lakefront residence · Las Vegas, Nevada</p></div>
-<nav aria-label="Footer"><a href="mailto:hotboxunlimited@gmail.com">Email the host</a><a href="https://www.mydesertshores.com/lagoon-beach-park">Guest information</a><a href="https://www.lakesideeventcenter.com/restaurant-row/">Neighborhood guide</a><a href="#top">Back to the view</a></nav>
+<div><a class="logo brand" href="#top" style="font-size:28px" aria-label="Desert Shores Lakefront Residence, back to top"><svg viewBox="0 0 48 40" fill="none" aria-hidden="true"><path d="M5 21c7-9 12 8 20 0s12 7 18 0M5 29c7-9 12 8 20 0s12 7 18 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M16 13a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Desert Shores<small>Lakefront Residence</small></span></a><p style="color:var(--mute);font-size:15px;margin-top:12px">Las Vegas, Nevada</p></div>
+<nav aria-label="Footer"><a href="mailto:hotboxunlimited@gmail.com">Email the host</a><button type="button" class="linkbtn" data-info style="color:#0b6a82">Guest details</button><a href="tel:+17028109080">702-810-9080</a><a href="https://www.lakesideeventcenter.com/restaurant-row/">Neighborhood guide</a><a href="#top">Back to the view</a></nav>
 <small>Rates and availability are confirmed with the host. Beach and boat access are seasonal and subject to association rules. Some photos are virtually staged or enhanced.</small>
 </footer>
+<style>
+.info{border:0;border-radius:24px;padding:clamp(24px,4vw,44px);width:min(92vw,680px);max-height:86vh;overflow:auto;background:#fff;color:var(--ink)}.info::backdrop{background:rgba(7,39,51,.72)}
+.info h2{font-size:clamp(30px,4vw,44px);margin:10px 48px 8px 0}.info h3{font-size:22px;margin:22px 0 6px}.info p{color:var(--mute);font-size:16px}
+.info .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:700 18px var(--body);cursor:pointer;color:var(--deep)}
+</style>
+<dialog class="info" id="info" aria-labelledby="info-t"><button type="button" class="x" id="info-x" aria-label="Close details">✕</button>
+<p class="eyebrow">Before your stay</p><h2 id="info-t">A few useful <em>details.</em></h2>
+<h3>Beach and boating</h3><p>The community lagoon is a sandy beach surrounding a filtered swimming lagoon, separate from the lakes. Access requires community credentials and host confirmation. Swimming and community boats operate seasonally, so check the association’s current schedule before planning your visit. <a href="https://www.mydesertshores.com/lagoon-beach-park">Community hours and access</a></p>
+<h3>Dining and spa</h3><p>The five featured dining spots are in Lakeside Village. The neighborhood day spa is independently operated and requires appointments. The residence’s steam shower is a separate at-home amenity.</p>
+<h3>Photos and travel times</h3><p>The gallery includes virtually staged and enhanced images as well as original neighborhood photography. Current furnishings and amenities should be confirmed with the host. Walk and drive times are approximate host estimates.</p>
+<h3>Stay requests</h3><p>The stay form emails your inquiry directly to Micah at hotboxunlimited@gmail.com. You can also call 702-810-9080 or email directly. This is not a live reservation calendar. Rates, availability and your stay are confirmed directly with Micah.</p>
+</dialog>
 
 <script>
 (function(){
@@ -281,10 +310,30 @@ var rail=document.getElementById('rail');function go(d){rail.scrollBy({left:d*Ma
 document.getElementById('prev').onclick=function(){go(-1)};document.getElementById('next').onclick=function(){go(1)};
 rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
 
-document.getElementById('inq').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value};
-var body='Name: '+v('f-n')+'\nEmail: '+v('f-e')+'\nArrival: '+v('f-in')+'\nDeparture: '+v('f-out')+'\nGuests: '+v('f-g')+'\n\n'+v('f-m');
-document.getElementById('sent').textContent='Your email app should open with the details filled in. If it does not, write to hotboxunlimited@gmail.com or call 702-810-9080.';
-window.location.href='mailto:hotboxunlimited@gmail.com?subject='+encodeURIComponent('Desert Shores stay inquiry')+'&body='+encodeURIComponent(body)});
+var form=document.getElementById('inq'),sent=document.getElementById('sent'),busy=false,M='hotboxunlimited@gmail.com';
+function say(t,bad){sent.textContent=t;sent.style.color=bad?'#b3261e':''}
+form.addEventListener('submit',function(e){e.preventDefault();if(busy)return;var v=function(id){return document.getElementById(id).value.trim()};
+var a=v('f-in'),d=v('f-out'),n=v('f-n'),em=v('f-e'),g=v('f-g')||'2',m=v('f-m');
+if(!a||!d||!n||!/^\S+@\S+\.\S+$/.test(em)){say('Please add your arrival and departure dates, your name and a valid email.',1);return}
+if(d<=a){say('Departure needs to be after arrival.',1);return}
+var fmt=function(x){return new Date(x+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
+var nights=Math.round((new Date(d+'T12:00:00')-new Date(a+'T12:00:00'))/864e5);
+var body='Name: '+n+'\nEmail: '+em+'\nArrival: '+fmt(a)+'\nDeparture: '+fmt(d)+'\nNights: '+nights+'\nGuests: '+g+'\n\n'+m;
+var btn=form.querySelector('button[type=submit]');busy=true;btn.disabled=true;btn.textContent='Sending…';say('Sending your inquiry to Micah.');
+var ctl=window.AbortController?new AbortController():null,to=setTimeout(function(){if(ctl)ctl.abort()},12000);
+fetch('https://formsubmit.co/ajax/'+M,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},signal:ctl?ctl.signal:undefined,body:JSON.stringify({name:n,email:em,arrival:fmt(a),departure:fmt(d),nights:String(nights),guests:g,message:m||'Please share availability and details for these dates.',_subject:'New Desert Shores Stay Inquiry',_template:'table',_url:location.origin+location.pathname,_honey:document.getElementById('f-h').value})})
+.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw 0})})
+.then(function(){form.reset();btn.textContent='Inquiry sent';say('Thank you. Your inquiry has been sent and Micah will reply to the email you gave. Dates are reserved only after he confirms.')})
+.catch(function(){btn.disabled=false;btn.textContent='Send inquiry';say('We could not send that from here, so your email app should open with the details filled in. You can also write to '+M+' or call 702-810-9080.');
+window.location.href='mailto:'+M+'?subject='+encodeURIComponent('Desert Shores stay inquiry')+'&body='+encodeURIComponent(body)})
+.then(function(){clearTimeout(to);busy=false})});
+
+var hdr=document.querySelector('header.nav'),burger=document.getElementById('burger');
+function menu(o){hdr.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)}
+burger.onclick=function(){menu(!hdr.classList.contains('open'))};hdr.querySelectorAll('nav a,.btn,.logo').forEach(function(l){l.addEventListener('click',function(){menu(false)})});
+var info=document.getElementById('info');document.querySelectorAll('[data-info]').forEach(function(b){b.onclick=function(){if(info.showModal)info.showModal()}});
+document.getElementById('info-x').onclick=function(){info.close()};info.addEventListener('click',function(e){if(e.target===info)info.close()});
+document.getElementById('spa-pics').addEventListener('click',function(){document.querySelector('.chips button[data-f="s"]').click()});
 
 /* Tide line: a ripple down the page that draws as you scroll */
 var svg=document.getElementById('tide'),p1=document.getElementById('tide1'),p2=document.getElementById('tide2');

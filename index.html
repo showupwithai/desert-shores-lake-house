@@ -58,6 +58,7 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .hero .eyebrow{color:#fff}.hero-waves{position:absolute;left:0;right:0;bottom:-1px;z-index:3}
 .hero-waves svg{position:absolute;bottom:0;left:0;width:200%;height:clamp(50px,8vw,110px);animation:swell 14s linear infinite}
 .hero-waves svg+svg{animation-duration:22s;opacity:.55}@keyframes swell{to{transform:translateX(-50%)}}
+@media(max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(7,39,51,.08),rgba(7,39,51,.22) 24%,rgba(7,39,51,.7) 42%,rgba(7,39,51,.84))}.hero h1,.hero .eyebrow,.hero p.sub{text-shadow:0 2px 16px rgba(7,39,51,.6)}}
 </style>
 <section class="hero" id="top">
 <img src="assets/house-29.webp" alt="The lakeside balcony at Desert Shores, looking out over the water" onerror="this.remove()">
@@ -232,6 +233,8 @@ p{margin:0}.eyebrow{font:700 12px/1 var(--body);letter-spacing:.2em;text-transfo
 .plan label{display:flex;flex-direction:column;gap:6px;font:600 14px var(--body);color:var(--mute)}
 .plan input,.plan textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1.5px solid #7fa9b6;background:var(--sky);color:var(--ink);font:400 16px var(--body)}
 .plan .full{grid-column:1/-1}#sent{font-size:15px;color:var(--mute)}
+.plan label{min-width:0}.plan input,.plan textarea{min-width:0;max-width:100%}
+@supports (-webkit-touch-callout:none){.plan input[type=date]{-webkit-appearance:none;appearance:none;display:block}.plan input[type=date]::-webkit-date-and-time-value{text-align:left}}
 </style>
 <section class="plan" id="plan">
 <div class="txt" style="display:flex;flex-direction:column;gap:22px">
